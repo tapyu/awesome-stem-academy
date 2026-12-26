@@ -98,7 +98,7 @@
 
 ## Classical Mechanics
 
-- [`course`](https://sidechair.io/courses/flight-forces/) **Flight Forces** - A self-paced physics course of 14 chapters and 84 lessons, from units and equations through thrust to a two-stage rocket's liftoff and landing. Free to open in the browser without an account.
+- [`course`](https://sidechair.io/courses/flight-forces/) **Flight Forces** - A self-paced physics course of 14 chapters and 84 lessons, from units and equations through thrust to a two-stage rocket's liftoff and landing. Free to open in the browser without an account, on Sidechair.
 
 ## Communication & Navigation Systems
 
