@@ -42,6 +42,7 @@
 - [Artificial Intelligence & Data Science](#artificial-intelligence--data-science)
   - [Machine Learning & Neural Networks](#machine-learning--neural-networks)
 - [Linear Algebra](#linear-algebra)
+- [Classical Mechanics](#classical-mechanics)
 - [Communication & Navigation Systems](#communication--navigation-systems)
   - [Satellite-based systems](#satellite-based-systems)
 - [Numerical Methods](#numerical-methods)
